@@ -56,6 +56,10 @@
       <HintPath>$(ProgramData)\BHoM\Assemblies\Dimensional_oM.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Dlubal.RFEM3">
+      <HintPath>$(NuGetPackageRoot)bhom.interop.rfem3\1.0.0\lib\net45\Dlubal.RFEM3.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
     <Reference Include="Geometry_Engine">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>$(ProgramData)\BHoM\Assemblies\Geometry_Engine.dll</HintPath>
@@ -65,6 +69,10 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>$(ProgramData)\BHoM\Assemblies\Geometry_oM.dll</HintPath>
       <Private>False</Private>
+    </Reference>
+    <Reference Include="Interop.RFEM3">
+      <HintPath>$(NuGetPackageRoot)bhom.interop.rfem3\1.0.0\lib\net45\Interop.RFEM3.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
     </Reference>
     <Reference Include="Physical_oM">
       <SpecificVersion>False</SpecificVersion>
@@ -96,14 +104,11 @@
       <HintPath>$(ProgramData)\BHoM\Assemblies\Structure_oM.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <PackageReference Include="BHoM.Interop.RFEM3" Version="1.0.0" ExcludeAssets="compile;runtime" />
     <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
     <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
     <Reference Include="Dlubal.DynamPro">
       <HintPath>$(NuGetPackageRoot)bhom.interop.rfem5\1.0.0\lib\net45\x86\Dlubal.DynamPro.dll</HintPath>
-      <EmbedInteropTypes>True</EmbedInteropTypes>
-    </Reference>
-    <Reference Include="Dlubal.RFEM3">
-      <HintPath>$(NuGetPackageRoot)bhom.interop.rfem3\1.0.0\lib\net45\Dlubal.RFEM3.dll</HintPath>
       <EmbedInteropTypes>True</EmbedInteropTypes>
     </Reference>
     <Reference Include="Dlubal.RFEM5">
@@ -116,10 +121,6 @@
     </Reference>
     <Reference Include="Dlubal.TimberPro">
       <HintPath>$(NuGetPackageRoot)bhom.interop.rfem5\1.0.0\lib\net45\x86\Dlubal.TimberPro.dll</HintPath>
-      <EmbedInteropTypes>True</EmbedInteropTypes>
-    </Reference>
-    <Reference Include="Interop.RFEM3">
-      <HintPath>$(NuGetPackageRoot)bhom.interop.rfem3\1.0.0\lib\net45\Interop.RFEM3.dll</HintPath>
       <EmbedInteropTypes>True</EmbedInteropTypes>
     </Reference>
   </ItemGroup>
